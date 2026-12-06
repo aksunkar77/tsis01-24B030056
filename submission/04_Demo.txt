@@ -2,19 +2,27 @@ TSIS #01 — Demo information
 
 Public HTTPS URL: https://aksunkar77.github.io/tsis01-24B030056/
 GitHub repository: https://github.com/aksunkar77/tsis01-24B030056
-Release tag: v1.0
-Current tag commit observed during report preparation (will change when final files are committed): a15cab0a5a9c63d7a70923220947b1a8bf8a501d
 
 Test credentials: Not required. The portfolio has no authentication.
 
 Demonstrated features:
 - English, Kazakh, Russian and Mongolian language selection
-- Responsive desktop/mobile navigation
+- Responsive desktop and mobile layout with mobile navigation
 - Education, skills, projects, interests, future plans and contact sections
-- Project detail modal and public GitHub profile link
+- Project filtering and project detail interactions
+- Public GitHub profile and project links
 
-Known limitations:
-- The current tag's latest GitHub Pages workflow failed with a generic deployment error; rerun and verify deployment for the final tagged commit.
-- Confirm whether GitHub Pages is accepted in place of the InfinityFree hosting flow described in the assignment guide.
-- Six AI interaction files contain summaries where verbatim transcripts were unavailable.
-- Second-person usability review and full keyboard-only accessibility review remain outstanding.
+Testing:
+- The student reports completing the 15 manual checks recorded in docs/tests.csv.
+- The latest GitHub Pages workflow associated with the documentation update completed successfully (workflow run 26).
+- See docs/04_testing.md for the recorded scope and results.
+
+Known limitations and submission notes:
+- The site is static and does not include authentication, a database or a working contact form.
+- GitHub Pages is used instead of the InfinityFree hosting flow described in the course lesson. Confirm that this alternative is accepted by the instructor.
+- The six AI exchange files and AI evidence PDF contain representative prompts and responses, not verbatim historical transcripts.
+- The instructor supervision checkpoints remain pending until actual discussions and feedback are recorded.
+- The evidence folder currently contains no committed screenshots; add genuine screenshots if they are required as evidence.
+- Complete any required Microsoft Forms submission separately and retain its actual confirmation.
+
+The v1.0 tag refers to an earlier project snapshot. Check the latest main branch and release information before treating that tag as the final submission version.
