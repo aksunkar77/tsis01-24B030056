@@ -613,7 +613,13 @@ const dialogText = document.getElementById('detailText');
 document.querySelectorAll('[data-detail]').forEach(button => {
   button.addEventListener('click', () => {
     const key = button.dataset.detail;
-    const item = localizedDetailContent[currentLanguage]?.[key] || detailContent[key];
+    // Read the actual selected page language at click time, not a stale variable.
+    const pageLanguage = document.documentElement.lang || currentLanguage || 'en';
+    const language = pageLanguage === 'kz' ? 'kk' : pageLanguage;
+    const localized = localizedDetailContent[language];
+    const item = localized && Object.prototype.hasOwnProperty.call(localized, key)
+      ? localized[key]
+      : detailContent[key];
     if (!item) return;
     dialog.classList.remove('project-readme-dialog');
     document.getElementById('detailExtra').replaceChildren();
