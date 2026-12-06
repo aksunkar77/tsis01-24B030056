@@ -1,0 +1,12 @@
+flowchart TB
+  Browser[Browser]
+  HTML[ index.html<br/>Semantic sections ]
+  CSS[ styles.css<br/>Responsive design ]
+  JS[ app.js<br/>Translations, menu, filters ]
+  Assets[ assets/<br/>Portrait image ]
+  Storage[(localStorage<br/>Language preference)]
+  Browser --> HTML
+  HTML --> CSS
+  HTML --> JS
+  HTML --> Assets
+  JS <--> Storage

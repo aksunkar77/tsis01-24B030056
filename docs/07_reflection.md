@@ -1,0 +1,15 @@
+# 07 — Reflection
+
+This project gave me an opportunity to bring together the topics I have been learning in Information Systems and present them in a practical way. Instead of treating the portfolio as only a page with my name and a list of skills, I planned it as a small information product for visitors who may want to understand my background, interests and project experience.
+
+One of the main decisions was to use plain HTML, CSS and JavaScript. A framework could provide reusable components, but it would also add installation, build and deployment steps. For a single-page portfolio with a limited number of interactions, a static implementation was a simpler choice. It also helped me understand the relationship between semantic structure, styling and browser behaviour more clearly. The trade-off is that translations and repeated content need to be maintained manually.
+
+The visual design was guided by the reference screenshots: light blue surfaces, navy text, rounded cards and a clear portrait-led introduction. I wanted the page to feel personal without being crowded. I used a consistent spacing system, a small set of colours and responsive grids. The mobile layout required separate decisions: the desktop navigation becomes a menu, cards stack vertically and the portrait is resized to fit the screen.
+
+Another important part was multilingual content. English, Kazakh and Russian are required for the assignment, and I added Mongolian as an extra option. The language dictionaries are kept in one JavaScript object, and the selected language is saved locally. This made the interaction easier to maintain, but it also showed me that translation is not just replacing words: labels need to remain readable and the page language must be updated for browser and accessibility tools. The translations should still be reviewed by fluent speakers.
+
+The project section includes a mixture of team work, coursework and practice projects. It is important to describe these honestly. I have linked only the public repositories that were supplied and kept the remaining entries as short academic project summaries rather than pretending every project has a separate public repository. Before final submission, I need to check that each description matches the actual work and that team contributions are represented accurately.
+
+AI assistance was useful for organizing the work, drafting a first implementation and identifying checks to perform. However, generated code is not proof that a requirement works. I need to run the page in a browser, test language switching, inspect mobile overflow, check every link and verify the hosted version. The test plan therefore leaves results as NOT RUN until I perform those checks and collect evidence.
+
+Overall, this assignment helped me practise requirements analysis, interface design, front-end implementation, privacy awareness and testing as connected parts of software development. My next step is to validate the portfolio with another person, correct any issues they find, deploy it over HTTPS and make sure the final repository reflects the version I actually tested.
