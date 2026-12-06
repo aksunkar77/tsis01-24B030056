@@ -73,3 +73,50 @@ body{font-size:16px;line-height:1.75}
  .project-readme-dialog #detailText{font-size:14px}
  .readme-section p,.readme-section li{font-size:12px}
 }
+
+/* Final mobile education timeline layout fix */
+@media (max-width: 720px) {
+  .timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    min-width: 0;
+  }
+  .timeline-card {
+    display: grid !important;
+    grid-template-columns: 42px minmax(0, 1fr) !important;
+    grid-template-areas:
+      "date date"
+      "mark content";
+    align-items: start;
+    column-gap: 14px;
+    row-gap: 12px;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding: 19px;
+    overflow: hidden;
+  }
+  .timeline-card .timeline-date { grid-area: date; min-width: 0; }
+  .timeline-card .timeline-mark { grid-area: mark; width: 42px; height: 42px; }
+  .timeline-card .timeline-content { grid-area: content; min-width: 0; width: 100%; }
+  .timeline-card .timeline-content h3 {
+    margin: 3px 0 8px;
+    font-size: 17px;
+    line-height: 1.45;
+    overflow-wrap: break-word;
+    word-break: normal;
+    hyphens: auto;
+  }
+  .timeline-card .timeline-content p {
+    font-size: 14px;
+    line-height: 1.75;
+    overflow-wrap: break-word;
+  }
+  .timeline-card .timeline-content small {
+    display: block;
+    line-height: 1.7;
+    overflow-wrap: break-word;
+  }
+}
