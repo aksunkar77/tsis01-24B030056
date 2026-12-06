@@ -9,7 +9,7 @@
 | Hosting platform | GitHub Pages |
 | Deployment method | GitHub Actions |
 | Release tag | v1.0 (earlier project snapshot) |
-| Latest checked workflow | Run 26 |
+| Latest checked workflow | Run 32 |
 | Latest checked workflow status | Successful |
 
 ## Deployment Process
@@ -26,7 +26,7 @@ The process used was:
 
 ## Launch Verification
 
-The GitHub Actions workflow associated with the latest checked documentation update (run 26) completed with a successful conclusion. This confirms that the workflow ran successfully for that commit.
+The GitHub Actions workflow for the latest documentation commit completed successfully. The checked run was **run 32**, with a successful conclusion.
 
 Website URL:
 
