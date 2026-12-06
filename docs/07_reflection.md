@@ -1,15 +1,39 @@
-# 07 — Reflection
+# 07 — Project Reflection
 
-This project gave me an opportunity to bring together the topics I have been learning in Information Systems and present them in a practical way. Instead of treating the portfolio as only a page with my name and a list of skills, I planned it as a small information product for visitors who may want to understand my background, interests and project experience.
+## Introduction
 
-One of the main decisions was to use plain HTML, CSS and JavaScript. A framework could provide reusable components, but it would also add installation, build and deployment steps. For a single-page portfolio with a limited number of interactions, a static implementation was a simpler choice. It also helped me understand the relationship between semantic structure, styling and browser behaviour more clearly. The trade-off is that translations and repeated content need to be maintained manually.
+During this assignment, I developed a personal portfolio website to present my background, education, technical skills, projects, and personal interests. The main goal was to create a website that is easy to navigate, informative, and available in multiple languages. This project gave me an opportunity to apply the web development knowledge I had learned and understand how a website is developed from planning to deployment.
 
-The visual design was guided by the reference screenshots: light blue surfaces, navy text, rounded cards and a clear portrait-led introduction. I wanted the page to feel personal without being crowded. I used a consistent spacing system, a small set of colours and responsive grids. The mobile layout required separate decisions: the desktop navigation becomes a menu, cards stack vertically and the portrait is resized to fit the screen.
+## What I Learned
 
-Another important part was multilingual content. English, Kazakh and Russian are required for the assignment, and I added Mongolian as an extra option. The language dictionaries are kept in one JavaScript object, and the selected language is saved locally. This made the interaction easier to maintain, but it also showed me that translation is not just replacing words: labels need to remain readable and the page language must be updated for browser and accessibility tools. The translations should still be reviewed by fluent speakers.
+One of the most important things I learned was how HTML, CSS, and JavaScript work together. HTML provides the structure of a website, CSS controls its appearance, and JavaScript adds interactive functionality.
 
-The project section includes a mixture of team work, coursework and practice projects. It is important to describe these honestly. I have linked only the public repositories that were supplied and kept the remaining entries as short academic project summaries rather than pretending every project has a separate public repository. Before final submission, I need to check that each description matches the actual work and that team contributions are represented accurately.
+I improved my understanding of organizing content into meaningful sections and using consistent styling. I also gained experience with responsive design and learned why a website should be tested at different screen sizes.
 
-AI assistance was useful for organizing the work, drafting a first implementation and identifying checks to perform. However, generated code is not proof that a requirement works. I need to run the page in a browser, test language switching, inspect mobile overflow, check every link and verify the hosted version. The test plan therefore leaves results as NOT RUN until I perform those checks and collect evidence.
+Another useful part of the project was multilingual support. Preparing the portfolio in Kazakh, Russian, English, and Mongolian required me to organize the text carefully and keep the same general structure across languages.
 
-Overall, this assignment helped me practise requirements analysis, interface design, front-end implementation, privacy awareness and testing as connected parts of software development. My next step is to validate the portfolio with another person, correct any issues they find, deploy it over HTTPS and make sure the final repository reflects the version I actually tested.
+I also practiced using Git and GitHub. I learned how to commit changes, push files to a remote repository, check the project history, and publish a static website using GitHub Pages.
+
+## Challenges and Solutions
+
+One challenge was deciding what information should be included in the portfolio. Some project descriptions were initially too short and did not explain the actual purpose or functionality. I improved the content by organizing project descriptions around their purpose, main features, technologies, and what I learned.
+
+Another challenge was making the design consistent. I needed to pay attention to typography, spacing, navigation, and the way information was displayed. I made adjustments to improve readability and make the website easier to use on smaller screens.
+
+Supporting several languages also required careful content organization. I had to consider whether translated text would fit the same layout and remain understandable.
+
+## Use of AI Tools
+
+I used ChatGPT as a supporting tool during different stages of the assignment. It helped me plan the website structure, understand implementation approaches, improve content, and prepare testing and deployment checklists.
+
+I treated AI suggestions as recommendations rather than automatically accepting everything. I reviewed the suggestions and decided which ones were relevant to my project. The final editing, implementation decisions, and verification remained my responsibility.
+
+## What I Would Improve
+
+If I had more time, I would add more practical project demonstrations and improve accessibility testing. I would also like to test the website with more users and collect feedback about navigation and readability.
+
+In the future, I plan to add more projects as I gain experience in Information Systems and web development. This would make the portfolio more representative of my technical progress.
+
+## Conclusion
+
+Overall, this assignment helped me connect theoretical knowledge with practical development. I gained experience in website structure, styling, JavaScript functionality, multilingual content, version control, and deployment. I also learned that completing a website involves more than making it look good: its content, usability, testing, and supporting documentation are equally important.
