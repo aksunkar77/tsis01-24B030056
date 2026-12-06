@@ -1,9 +1,10 @@
 # 04 — Testing plan and results
 
-All 15 test cases were completed manually by the student and recorded as **PASS**.
+The manual test record currently contains **15 PASS**, **0 FAIL** and **1 NOT RUN**.
 
 ## Test coverage
-- Language switching: English, Kazakh and Russian.
+- Language switching: English, Kazakh and Russian (manual PASS records).
+- Mongolian: the MN selector and translation dictionary are present in source code, but the live browser interaction and document language attribute still need to be checked (T-16 NOT RUN).
 - Navigation and project filtering.
 - External GitHub link.
 - Responsive layouts at 375px and 768px.
@@ -16,10 +17,10 @@ All 15 test cases were completed manually by the student and recorded as **PASS*
 
 ## Results
 - **15 PASS**
-- **0 NOT RUN**
+- **1 NOT RUN**
 - **0 FAIL**
 
-The detailed test steps, expected results, actual results and outcomes are recorded in `tests.csv`. The evidence field identifies the student's confirmed manual test run.
+The detailed test steps, expected results, actual results and outcomes are recorded in `tests.csv`. The existing PASS results are recorded as student-confirmed manual checks. T-16 is intentionally left NOT RUN because the live page could not be interactively verified during this update.
 
 ## Evidence status
 
