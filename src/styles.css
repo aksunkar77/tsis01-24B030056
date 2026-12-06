@@ -60,6 +60,13 @@ body{font-size:16px;line-height:1.75}
 .readme-repo-link{display:inline-flex;margin-top:18px;padding:12px 17px;border-radius:12px;background:#2e6f9d;color:#fff;font-size:12px;font-weight:800}
 .readme-repo-link:hover{background:#245c85}
 @media(max-width:720px){
+ .timeline-card{grid-template-columns:42px minmax(0,1fr);align-items:start;column-gap:14px;row-gap:12px}
+ .timeline-date{grid-column:1/-1;grid-row:auto}
+ .timeline-mark{grid-column:1;grid-row:auto;align-self:start}
+ .timeline-content{grid-column:2;grid-row:auto;min-width:0}
+ .timeline-content h3{overflow-wrap:normal;word-break:normal;hyphens:auto}
+}
+@media(max-width:720px){
  .detail-dialog.project-readme-dialog{padding:25px 22px 28px;border-radius:20px;max-height:88vh}
  .project-readme-dialog .dialog-top{top:-25px}
  .project-readme-dialog #detailTitle{font-size:25px}
