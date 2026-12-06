@@ -5,7 +5,7 @@
   "site_url": "https://aksunkar77.github.io/tsis01-24B030056/",
   "repo_url": "https://github.com/aksunkar77/tsis01-24B030056",
   "release_tag": "v1.0",
-  "vibe_platform": "ChatGPT (AI assistance) and Visual Studio Code",
+  "vibe_platform": "Bolt.new, ChatGPT (AI assistance), and Visual Studio Code",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -15,8 +15,10 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "The site is a static portfolio and does not include authentication or a contact form.",
-    "Some coursework projects are summaries; contributions and individual repository URLs should be confirmed before publication.",
-    "English and Kazakh proficiency are displayed as B2 and Mongolian as native, as supplied by the student."
+    "The site is a static portfolio and does not include authentication, a database or a working contact form.",
+    "GitHub Pages is used instead of the InfinityFree hosting flow described in the course lesson; instructor acceptance should be confirmed.",
+    "AI interaction records contain representative prompts and responses rather than verbatim historical transcripts.",
+    "Instructor supervision checkpoints and any required Microsoft Forms submission must be completed using actual records.",
+    "Some coursework projects are summaries; contributions and individual repository URLs should be confirmed before publication."
   ]
 }
