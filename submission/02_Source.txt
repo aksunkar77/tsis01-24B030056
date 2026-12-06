@@ -1,0 +1,4 @@
+Source code is in the `src/` directory.
+Local preview: open `src/index.html` or serve `src/` with VS Code Live Server.
+Repository: https://github.com/aksunkar77/tsis01-24B030056
+Vibe coding / AI assistance: ChatGPT. Editor: Visual Studio Code.

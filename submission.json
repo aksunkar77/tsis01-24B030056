@@ -1,0 +1,22 @@
+{
+  "student_id": "24B030056",
+  "full_name": "Serekbol Aksunkar",
+  "group": "Thu, 14 - 17",
+  "site_url": "https://",
+  "repo_url": "https://github.com/aksunkar77/tsis01-24B030056",
+  "release_tag": "v1.0",
+  "vibe_platform": "ChatGPT (AI assistance) and Visual Studio Code",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "The site is a static portfolio and does not include authentication or a contact form.",
+    "Some coursework projects are summaries; contributions and individual repository URLs should be confirmed before publication.",
+    "English and Kazakh proficiency are displayed as B2 and Mongolian as native, as supplied by the student.",
+    "The hosted URL must be added after deployment."
+  ]
+}

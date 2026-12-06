@@ -1,0 +1,6 @@
+Demo URL: TO BE FILLED AFTER HTTPS DEPLOYMENT
+Repository: https://github.com/aksunkar77/tsis01-24B030056
+Commit: TO BE FILLED WITH THE FULL 40-CHARACTER SHA OF v1.0
+Test credentials: Not required (the portfolio has no authentication).
+Known limitations: See `docs/06_deployment.md` and `submission.json`.
+Demo evidence: Add real screenshots to `docs/evidence/` after testing.
