@@ -8,42 +8,38 @@
 | Repository | https://github.com/aksunkar77/tsis01-24B030056 |
 | Hosting platform | GitHub Pages |
 | Deployment method | GitHub Actions |
-| Release tag | v1.0 |
-| Final tagged commit | c9baf83ef26ac43c1639217395683c855cddf58d |
-| Deployment status | Successful |
+| Release tag | v1.0 (earlier project snapshot) |
+| Latest checked workflow | Run 26 |
+| Latest checked workflow status | Successful |
 
 ## Deployment Process
 
-The portfolio website was published using GitHub Pages. The source code is stored in the public GitHub repository, and the deployment workflow publishes the website files from the `src/` directory.
+The portfolio is published using GitHub Pages. The source code is stored in the public GitHub repository, and the deployment workflow publishes the website files from the `src/` directory.
 
-The deployment process involved:
+The process used was:
 
-1. Pushing the website source files to the GitHub repository.
-2. Configuring GitHub Pages to publish the project.
-3. Running the GitHub Actions deployment workflow.
-4. Checking the deployment result in the Actions tab.
-5. Opening the public HTTPS website to verify that it loads.
+1. Push the website source files to the GitHub repository.
+2. Configure GitHub Pages to use the repository's Actions workflow.
+3. Run the GitHub Actions deployment workflow.
+4. Check the workflow result in the Actions tab.
+5. Open the public HTTPS website to verify that it loads.
 
 ## Launch Verification
 
-The GitHub Actions deployment workflow completed successfully. The published website was also opened through its public URL.
+The GitHub Actions workflow associated with the latest checked documentation update (run 26) completed with a successful conclusion. This confirms that the workflow ran successfully for that commit.
 
-The website is available at:
+Website URL:
 
 https://aksunkar77.github.io/tsis01-24B030056/
 
+A successful workflow run and a live-site check are separate checks. Open the public URL again after the final source or deployment changes.
+
 ## Hosting Limitations
 
-The assignment lesson describes deployment using InfinityFree. However, this project was deployed using GitHub Pages instead.
+The course lesson describes deployment using InfinityFree. This project uses GitHub Pages instead. The website is publicly hosted through HTTPS, but the hosting provider and deployment process differ from the lesson. Confirm with the instructor that GitHub Pages is accepted for this assignment.
 
-The website is publicly accessible through HTTPS, but the hosting provider differs from the deployment method described in the lesson. This difference should be confirmed with the instructor.
+The website is static and does not include authentication, a database or a working contact form.
 
-The website is a static portfolio and does not include authentication, a database, or a working contact form.
+## Release Tag
 
-## Final Release
-
-The project has a `v1.0` release tag. The tagged commit is:
-
-`c9baf83ef26ac43c1639217395683c855cddf58d`
-
-Any changes made after this release must be committed, pushed, and checked again before the final submission.
+The repository has a `v1.0` tag, but it points to an earlier project snapshot and does not include the latest documentation updates. Do not treat it as the final state of the current `main` branch. Create or update the final release tag only after all required changes and evidence have been completed and verified.
