@@ -1,6 +1,20 @@
-Demo URL: TO BE FILLED AFTER HTTPS DEPLOYMENT
-Repository: https://github.com/aksunkar77/tsis01-24B030056
-Commit: TO BE FILLED WITH THE FULL 40-CHARACTER SHA OF v1.0
-Test credentials: Not required (the portfolio has no authentication).
-Known limitations: See `docs/06_deployment.md` and `submission.json`.
-Demo evidence: Add real screenshots to `docs/evidence/` after testing.
+TSIS #01 — Demo information
+
+Public HTTPS URL: https://aksunkar77.github.io/tsis01-24B030056/
+GitHub repository: https://github.com/aksunkar77/tsis01-24B030056
+Release tag: v1.0
+Current tag commit observed during report preparation (will change when final files are committed): a15cab0a5a9c63d7a70923220947b1a8bf8a501d
+
+Test credentials: Not required. The portfolio has no authentication.
+
+Demonstrated features:
+- English, Kazakh, Russian and Mongolian language selection
+- Responsive desktop/mobile navigation
+- Education, skills, projects, interests, future plans and contact sections
+- Project detail modal and public GitHub profile link
+
+Known limitations:
+- The current tag's latest GitHub Pages workflow failed with a generic deployment error; rerun and verify deployment for the final tagged commit.
+- Confirm whether GitHub Pages is accepted in place of the InfinityFree hosting flow described in the assignment guide.
+- Six AI interaction files contain summaries where verbatim transcripts were unavailable.
+- Second-person usability review and full keyboard-only accessibility review remain outstanding.
