@@ -9,8 +9,8 @@
 | Hosting platform | GitHub Pages |
 | Deployment method | GitHub Actions |
 | Release tag | v1.0 (earlier project snapshot) |
-| Latest checked workflow | Run 32 |
-| Latest checked workflow status | Successful |
+| Latest checked workflow | Run 40 (6 December 2026) |
+| Latest checked workflow status | Successful — commit `934969da295e29c9bdb1c504002f1c24f3e7ea2e` |
 
 ## Deployment Process
 
@@ -26,13 +26,15 @@ The process used was:
 
 ## Launch Verification
 
-The GitHub Actions workflow for the latest documentation commit completed successfully. The checked run was **run 32**, with a successful conclusion.
+The latest GitHub Actions deployment run checked was **run 40**, triggered by the T1 requirements update on 6 December 2026. It completed with a **successful** conclusion for commit `934969da295e29c9bdb1c504002f1c24f3e7ea2e`.
+
+[View successful deployment run](https://github.com/aksunkar77/tsis01-24B030056/actions/runs/47656256680).
 
 Website URL:
 
 https://aksunkar77.github.io/tsis01-24B030056/
 
-A successful workflow run and a live-site check are separate checks. Open the public URL again after the final source or deployment changes.
+A successful workflow run confirms that GitHub Pages deployment completed. It does not independently confirm that every page interaction works in a browser. The live URL should still be opened manually after the final source or deployment changes.
 
 ## Hosting Limitations
 
