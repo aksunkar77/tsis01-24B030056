@@ -14,3 +14,4 @@ T-12,,assets,Open page and inspect browser console/network.,No missing local fil
 T-13,,mobile menu,"At mobile width, open and close menu.","The mobile menu opens and closes correctly.","The mobile menu opens and closes correctly.",PASS,2026-12-06,User-confirmed manual test run,
 T-14,,language persistence,Select RU and refresh.,RU remains selected if localStorage is available.,RU remains selected if localStorage is available.,PASS,2026-12-06,User-confirmed manual test run,
 T-15,,privacy,Inspect all external URLs.,All external URLs use HTTPS.,All external URLs use HTTPS.,PASS,2026-12-06,User-confirmed manual test run,
+T-16,AC-07,language,"Select MN in the language selector.","Visible text is Mongolian and html lang=mn.","Not run in a browser; source inspection confirms the MN selector and translation dictionary exist.",NOT RUN,2026-12-06,Source inspection only; live browser verification still required,
