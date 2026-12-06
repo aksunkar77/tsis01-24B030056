@@ -412,13 +412,25 @@ const translations = {
   }
 };
 let currentLanguage='en';
+let activeProjectKey=null;
 function setLanguage(lang){
-  const code=translations[lang]?lang:'en';
+  const code=Object.prototype.hasOwnProperty.call(translations,lang)?lang:'en';
   currentLanguage=code;
   document.documentElement.lang=code;
-  document.querySelectorAll('[data-i18n]').forEach(el=>{const value=translations[code][el.dataset.i18n];if(value)el.textContent=value;});
-  document.querySelectorAll('[data-lang]').forEach(btn=>{const active=btn.dataset.lang===code;btn.classList.toggle('active',active);btn.setAttribute('aria-pressed',String(active));});
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const value=translations[code]?.[el.dataset.i18n];
+    if(value!==undefined) el.textContent=value;
+  });
+  document.querySelectorAll('[data-lang]').forEach(btn=>{
+    const active=btn.dataset.lang===code;
+    btn.classList.toggle('active',active);
+    btn.setAttribute('aria-pressed',String(active));
+  });
   try{localStorage.setItem('portfolio-language',code);}catch(e){/* Language still works when storage is unavailable. */}
+  // If a project detail is already open, redraw it in the newly selected language.
+  if(activeProjectKey && document.getElementById('detailDialog')?.open){
+    renderProjectDetails(activeProjectKey);
+  }
 }
 document.querySelectorAll('[data-lang]').forEach(btn=>btn.addEventListener('click',()=>setLanguage(btn.dataset.lang)));
 const menuButton=document.getElementById('menuToggle');const nav=document.getElementById('mainNav');
@@ -735,12 +747,15 @@ const projectReadmes = {
   }
 };
 
-function openProjectDetails(key){
+function renderProjectDetails(key){
   const item=projectReadmes[key];
   if(!item) return;
-  const localized=localizedProjects[currentLanguage]?.[key];
-  document.getElementById('detailTitle').textContent=localized?.[0] || item.title;
-  document.getElementById('detailText').textContent=localized?.[1] || item.intro;
+  const code=Object.prototype.hasOwnProperty.call(localizedProjects,currentLanguage)?currentLanguage:'en';
+  const localized=localizedProjects[code]?.[key];
+  const title=localized?.[0] || item.title;
+  const intro=localized?.[1] || item.intro;
+  document.getElementById('detailTitle').textContent=title;
+  document.getElementById('detailText').textContent=intro;
   const extra=document.getElementById('detailExtra');
   extra.replaceChildren();
   const sections=localized ? localized.slice(2) : item.sections;
@@ -760,12 +775,16 @@ function openProjectDetails(key){
   if(item.link){
     const a=document.createElement('a');
     a.className='readme-repo-link';a.href=item.link;a.target='_blank';a.rel='noopener noreferrer';
-    a.textContent=({kk:'Жобаның репозиторийін ашу ↗',ru:'Открыть репозиторий проекта ↗',en:'Open project repository ↗'})[currentLanguage] || 'Open project repository ↗';
+    a.textContent=({kk:'Жобаның репозиторийін ашу ↗',ru:'Открыть репозиторий проекта ↗',mn:'Төслийн repository-г нээх ↗',en:'Open project repository ↗'})[currentLanguage] || 'Open project repository ↗';
     extra.appendChild(a);
   }
+}
+function openProjectDetails(key){
+  activeProjectKey=key;
+  renderProjectDetails(key);
   const dialog=document.getElementById('detailDialog');
   dialog.classList.add('project-readme-dialog');
-  dialog.showModal();
+  if(!dialog.open) dialog.showModal();
 }
 document.querySelectorAll('.project-detail-trigger').forEach(card=>{
   card.addEventListener('click',event=>{
