@@ -7,8 +7,8 @@ Group: Thu, 14 - 17
 Website: https://aksunkar77.github.io/tsis01-24B030056/
 GitHub repository: https://github.com/aksunkar77/tsis01-24B030056
 Source directory: src/
-Local preview: open src/index.html or serve src/ with Visual Studio Code Live Server.
-Build tooling: none required; static HTML, CSS and vanilla JavaScript.
+Local preview: Open src/index.html or serve src/ with Visual Studio Code Live Server.
+Build tooling: None required; static HTML, CSS and vanilla JavaScript.
 
 Vibe-coding platform: Bolt.new
 AI assistant: ChatGPT (GPT-6)
@@ -16,6 +16,4 @@ Code editor: Visual Studio Code
 
 The source repository includes README.md, AGENTS.md, LICENSES.md, docs/, ai/, src/ and submission/.
 
-Known portfolio project links:
-Movie App: https://github.com/Zhansaya318/web-project
-To-Do List: https://github.com/aksunkar77/Software-
+Project links shown in the portfolio should be checked against the relevant public repositories. Do not use an incomplete or unverified repository URL as a project link.
