@@ -1,27 +1,31 @@
-﻿id,type,parent,text,priority,iteration
-FR-01,FR,,"Visitor can switch between English, Kazakh and Russian on the main page.",high,1
-FR-02,FR,,Visitor can also select Mongolian as an additional language.,medium,1
-FR-03,FR,,The selected language updates the document language attribute.,high,1
-FR-04,FR,,Visitor can navigate to all portfolio sections using the main navigation.,high,1
-FR-05,FR,,Visitor can view education history and study timeline.,high,1
-FR-06,FR,,Visitor can view skills and language proficiency information.,high,1
-FR-07,FR,,Visitor can browse project cards and filter them by category.,high,2
-FR-08,FR,,Visitor can open the public GitHub profile and supplied project repositories.,medium,2
-NFR-01,NFR,,"The layout must adapt to desktop, tablet and mobile widths.",high,1
-NFR-02,NFR,,The page must not create horizontal scrolling at 375px viewport width.,high,1
-NFR-03,NFR,,All content files and local assets must use valid relative paths.,high,1
-NFR-04,NFR,,All images must include meaningful alternative text.,high,1
-NFR-05,NFR,,External links must use HTTPS and safe new-tab attributes.,high,2
-NFR-06,NFR,,The website must not collect sensitive data or use tracking cookies.,high,2
+id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch the portfolio language to English, Kazakh or Russian.",high,1
+FR-02,FR,,"Visitor can also select Mongolian as an additional language.",medium,1
+FR-03,FR,,"The selected language updates the document language attribute.",high,1
+FR-04,FR,,"Visitor can navigate to all portfolio sections using the main navigation.",high,1
+FR-05,FR,,"Visitor can view education history and study information.",high,1
+FR-06,FR,,"Visitor can view technical skills and language proficiency.",high,1
+FR-07,FR,,"Visitor can browse project cards and filter them by category.",high,2
+FR-08,FR,,"Visitor can open the public GitHub profile and supplied project repositories.",medium,2
+NFR-01,NFR,,"The layout must adapt to desktop, tablet and mobile viewport widths.",high,1
+NFR-02,NFR,,"The page must not create horizontal scrolling at a 375px viewport width.",high,1
+NFR-03,NFR,,"All local content files and assets must use valid relative paths.",high,1
+NFR-04,NFR,,"All meaningful images must include appropriate alternative text.",high,1
+NFR-05,NFR,,"External links must use HTTPS and safe new-tab attributes when opened in a new tab.",high,2
+NFR-06,NFR,,"The website must not collect sensitive visitor data or use tracking cookies.",high,2
 US-01,US,FR-01,"As a visitor, I want to read the portfolio in English so that I can understand the content.",high,1
-AC-01,AC,US-01,"Given the home page, when I select EN, then the visible text is English and html lang is en.",high,1
-US-02,US,FR-01,"As a visitor, I want to read the portfolio in Kazakh.",high,1
-AC-02,AC,US-02,"Given the home page, when I select KZ, then the visible text is Kazakh and html lang is kk.",high,1
-US-03,US,FR-01,"As a visitor, I want to read the portfolio in Russian.",high,1
-AC-03,AC,US-03,"Given the home page, when I select RU, then the visible text is Russian and html lang is ru.",high,1
-US-04,US,FR-04,"As a visitor, I want to navigate to the education section.",high,1
-AC-04,AC,US-04,"Given any page position, when I select Education, then the education section is brought into view.",high,1
-US-05,US,FR-07,"As a visitor, I want to filter projects by web or software category.",medium,2
-AC-05,AC,US-05,"Given the project list, when I select Web or Software, then only matching cards remain visible.",medium,2
-US-06,US,FR-08,"As a visitor, I want to open the student GitHub profile.",medium,2
-AC-06,AC,US-06,"Given the contact section, when I activate GitHub, then the public profile opens in a new tab.",medium,2
+AC-01,AC,US-01,"Given the home page, when I select EN, then the visible text is English and the html lang attribute is en.",high,1
+US-02,US,FR-01,"As a visitor, I want to read the portfolio in Kazakh so that I can understand the content.",high,1
+AC-02,AC,US-02,"Given the home page, when I select KZ, then the visible text is Kazakh and the html lang attribute is kk.",high,1
+US-03,US,FR-01,"As a visitor, I want to read the portfolio in Russian so that I can understand the content.",high,1
+AC-03,AC,US-03,"Given the home page, when I select RU, then the visible text is Russian and the html lang attribute is ru.",high,1
+US-04,US,FR-04,"As a visitor, I want to navigate to the education section so that I can find study information quickly.",high,1
+AC-04,AC,US-04,"Given any page position, when I select Education in the main navigation, then the education section is brought into view.",high,1
+US-05,US,FR-07,"As a visitor, I want to filter projects by category so that I can find relevant work.",high,2
+AC-05,AC,US-05,"Given the project list, when I select a category such as Web or Software, then only matching project cards remain visible.",high,2
+US-06,US,FR-08,"As a visitor, I want to open the student's GitHub profile so that I can review public code.",medium,2
+AC-06,AC,US-06,"Given the contact section, when I activate the GitHub link, then the public profile opens successfully in a new tab.",medium,2
+US-07,US,FR-02,"As a visitor, I want to select Mongolian so that I can read the portfolio in an additional supported language.",medium,1
+AC-07,AC,US-07,"Given the home page, when I select MN, then the visible text is Mongolian and the html lang attribute is mn.",medium,1
+US-08,US,NFR-01,"As a mobile visitor, I want the portfolio layout to fit my screen so that I can use it without horizontal scrolling.",high,1
+AC-08,AC,US-08,"Given a 375px-wide viewport, when I open and navigate the portfolio, then the page content fits the viewport without horizontal scrolling.",high,1
