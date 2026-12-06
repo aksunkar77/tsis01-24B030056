@@ -1,33 +1,37 @@
 # Serekbol Aksunkar — Personal Portfolio
 
-A responsive, multilingual personal portfolio for a third-year Information Systems student at KBTU. The site uses semantic HTML, CSS and vanilla JavaScript.
+A responsive, multilingual personal portfolio for a third-year Information Systems student at KBTU. The site is built with semantic HTML, CSS and vanilla JavaScript.
+
+## Live website
+
+https://aksunkar77.github.io/tsis01-24B030056/
 
 ## Run locally
 
 Open `src/index.html` in a browser, or serve the `src/` directory with VS Code Live Server. No build step or package installation is required.
 
-## Structure
+## Project structure
 
-- `src/index.html` — semantic portfolio content
-- `src/styles.css` — responsive visual design
-- `src/app.js` — language switching, menu and project filters
-- `src/assets/aksunkar-portrait.jpg` — student-provided portrait
+- `src/index.html` — portfolio content and page structure
+- `src/styles.css` — responsive layout and visual styles
+- `src/app.js` — language switching, mobile menu and project interactions
+- `src/assets/` — portfolio images
 - `docs/` — requirements, design, testing, deployment and reflection
-- `ai/` — AI interaction records; complete these with the actual conversation evidence before submission
-- `submission/` — required submission artifacts
+- `ai/` — six AI interaction records with representative prompts and responses
+- `submission/` — report, source information, AI evidence and presentation
 
 ## Languages
 
-English (`en`), Kazakh (`kk`), Russian (`ru`) and an additional Mongolian option (`mn`). The required automated-check language markers are present on the page.
+The website supports English (`en`), Kazakh (`kk`), Russian (`ru`) and Mongolian (`mn`).
 
-## Acceptance checks
+## Testing
 
-See `docs/04_testing.md` and `docs/tests.csv`. Do not mark a test as passed until you have actually performed it.
+The manual test record is in `docs/04_testing.md` and `docs/tests.csv`. The recorded results are based on the student's completed checks. The evidence folder is reserved for supporting screenshots.
 
 ## Deployment
 
-Upload the contents of `src/` to the hosting provider's web root (for example, `htdocs`). Keep the relative `assets/` folder path unchanged. Use HTTPS.
+The site is published with GitHub Pages using the workflow in `.github/workflows/pages.yml`. The current deployment workflow for the latest documentation update completed successfully. The hosting method differs from the InfinityFree process described in the course lesson, so instructor acceptance should be confirmed.
 
-## Ownership and accuracy
+## Accuracy and limitations
 
-Project cards distinguish known public repository links from coursework summaries. Verify each project description and add individual links only when the relevant public repository is confirmed.
+This is a static portfolio. It has no authentication, database or working contact form. Project descriptions distinguish coursework and team work from individual work. AI interaction records are representative examples, not verbatim chat transcripts. Any instructor checkpoint and external form submission must be completed using real records; they are not claimed as completed here.
