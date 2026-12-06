@@ -19,7 +19,11 @@ All 15 test cases were completed manually by the student and recorded as **PASS*
 - **0 NOT RUN**
 - **0 FAIL**
 
-The detailed test steps, expected results, actual results and outcomes are recorded in `tests.csv`. The evidence field identifies the student's confirmed manual test run. Screenshots should be retained in `docs/evidence/` when included with the submission.
+The detailed test steps, expected results, actual results and outcomes are recorded in `tests.csv`. The evidence field identifies the student's confirmed manual test run.
+
+## Evidence status
+
+The repository's `docs/evidence/` folder currently contains no screenshots. Add genuine screenshots of the completed checks if the assignment requires visual evidence. Do not treat the CSV test record as a substitute for screenshots when screenshots are explicitly required.
 
 ## Limitations
 The site is a static portfolio and does not include authentication or a contact form.
