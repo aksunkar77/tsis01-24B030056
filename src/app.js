@@ -410,8 +410,10 @@ const translations = {
     "futureProjectsDesc": "Хэрэгтэй аппликейшн бүтээж, сурсан зүйлээ тэмдэглэн туршлагаа нэмэгдүүлэх."
   }
 };
+let currentLanguage='en';
 function setLanguage(lang){
   const code=translations[lang]?lang:'en';
+  currentLanguage=code;
   document.documentElement.lang=code;
   document.querySelectorAll('[data-i18n]').forEach(el=>{const value=translations[code][el.dataset.i18n];if(value)el.textContent=value;});
   document.querySelectorAll('[data-lang]').forEach(btn=>{const active=btn.dataset.lang===code;btn.classList.toggle('active',active);btn.setAttribute('aria-pressed',String(active));});
@@ -427,12 +429,67 @@ let initial='en';try{initial=localStorage.getItem('portfolio-language')||'en';}c
 
 
 const detailContent = {"python": ["Python", "Used for programming exercises, backend work and small applications. I have practised functions, data structures, validation and writing code that solves a defined problem."], "java": ["Java", "Used in object-oriented programming coursework, including classes, objects, encapsulation, validation and modelling simple systems."], "javascript": ["JavaScript", "Used to add behaviour to web pages, work with events and update page content. This portfolio also uses JavaScript for language switching and interactive details."], "typescript": ["TypeScript", "Used in React projects to describe data models, make component logic safer and build features with clearer types."], "cpp": ["C++", "Part of my programming-language foundation and practice with core programming concepts."], "html": ["HTML", "Used to structure pages with semantic elements, accessible navigation, headings, links and content sections."], "css": ["CSS", "Used to create responsive layouts, card-based interfaces, typography, spacing, colours and mobile navigation."], "react": ["React", "Used in the Smart Campus Room Availability Checker to build a component-based interface and manage user interactions."], "angular": ["Angular", "Used for front-end coursework and practice building structured applications with components and services."], "django": ["Django", "Used in the BiteBox food delivery backend and API-oriented development, including models, views and application logic."], "rest": ["REST API", "Practised designing and using endpoints to exchange structured data between a client and a backend."], "sql": ["SQL", "Used to query, organize and manage relational data, including filtering and joining records."], "postgresql": ["PostgreSQL", "Used as the relational database for the BiteBox Food Delivery System."], "sqlite": ["SQLite", "Used for lightweight relational database practice and local development."], "oop": ["Object-oriented programming", "Practised classes, objects, encapsulation, methods and modelling real-world concepts in code."], "structures": ["Data structures", "Studied how data can be organized and accessed, and how the choice of structure affects program logic."], "algorithms": ["Algorithms", "Practised breaking tasks into clear steps and implementing logic for validation and problem solving."], "testing": ["Software testing", "Worked with automated tests to check expected behaviour and catch regressions in coursework projects."], "debugging": ["Debugging", "Practised reproducing errors, tracing causes, making focused changes and checking that fixes do not break existing behaviour."], "git": ["Git", "Used commits and branches to track changes and keep project work organized."], "github": ["GitHub", "Used repositories, branches and commits to collaborate and present project source code."], "vscode": ["Visual Studio Code", "Used as a code editor for web development, project organization and debugging."], "pycharm": ["PyCharm", "Used for Python and Django development."], "postman": ["Postman", "Used to send API requests and inspect responses while working with backend endpoints."], "vite": ["Vite", "Used as a development and build tool for modern front-end projects."], "badminton": ["Badminton", "I enjoy badminton because it keeps me active and gives me a refreshing break from studying. I like the mix of focus, movement and quick decisions."], "cooking": ["Cooking", "Cooking is a creative hobby for me. I enjoy trying recipes, preparing meals and learning how small changes in ingredients can affect the result."], "reading": ["Reading", "I enjoy reading because it helps me slow down, explore different ideas and improve my vocabulary. I like having a quiet activity away from screens."], "webtoon": ["Manga & webtoons", "I enjoy reading manga and webtoons. I’m currently reading “Remarried Empress” and “Impress”. Reading stories also helps me practise languages and learn natural expressions."], "kdrama": ["K-dramas", "I enjoy Korean dramas, especially romance stories. One of my favourites is “Extraordinary Attorney Woo”; I like stories with memorable characters, warmth and emotional depth."], "kpop": ["K-pop", "I listen to K-pop, and TXT is one of the groups I enjoy. I especially like Huening Kai (HA), and I enjoy discovering music, performances and behind-the-scenes content."], "volunteer": ["Volunteering", "Volunteering has given me opportunities to contribute, work with other people and learn from experiences outside the classroom."], "ai": ["AI & Machine Learning", "I want to build a stronger foundation in mathematics, data analysis and machine learning. My next step is to keep practising with small, well-understood projects before moving to more advanced topics."], "masters": ["Master’s degree", "After completing my bachelor’s degree, I would like to consider a Master’s programme that helps me deepen my knowledge in information systems, AI or a related technology field."], "career": ["Career & experience", "I plan to look for internship opportunities, gain experience in real development teams and learn how professional software projects are planned, built and maintained."], "teaching": ["Teaching & sharing", "I enjoy explaining ideas when I understand them. In the future, I would like to share technical knowledge and may pursue a university teaching career."], "growth": ["Personal growth", "I want to keep improving my English, communication skills and confidence, while maintaining the curiosity and discipline that help me learn."], "projects": ["Meaningful projects", "I want to keep building practical applications, learn from feedback and document my work clearly so that each project becomes a useful learning experience."]};
+const localizedDetailContent = {
+  kk: {
+    cooking:["Тамақ дайындау","Тамақ дайындау — менің шығармашылық хоббиім. Жаңа рецепттерді байқап, ас әзірлеуді және ингредиенттерді сәл өзгерткенде дәмнің қалай өзгеретінін үйренгенді ұнатамын."],
+    badminton:["Бадминтон","Бадминтон ойнағанды ұнатамын: ол белсенді болуға көмектесіп, сабақтан демалдырады. Маған зейін, қозғалыс және жылдам шешім қабылдау үйлесімі ұнайды."],
+    reading:["Кітап оқу","Кітап оқу ойымды жинақтауға, жаңа идеялармен танысуға және сөздік қорымды кеңейтуге көмектеседі."],
+    webtoon:["Манга және вебтундар","Манга мен вебтун оқығанды ұнатамын. Қазір “Remarried Empress” және “Impress” оқып жүрмін. Оқиғалар тіл үйренуге де көмектеседі."],
+    kdrama:["Корей сериалдары","Корей сериалдарын, әсіресе романтикалық оқиғаларды ұнатамын. Сүйікті сериалдарымның бірі — “Extraordinary Attorney Woo”."],
+    kpop:["K-pop","K-pop тыңдаймын. TXT — ұнатдаг топтарымның бірі, әсіресе Huening Kai маған ұнайды."],
+    volunteer:["Еріктілік","Еріктілік маған қоғамға үлес қосуға, адамдармен бірге жұмыс істеуге және анги тан тыс тәжірибе жинауға мүмкіндік береді."],
+    ai:["Жасанды интеллект және машиналық оқыту","Математика, деректерді талдау және машиналық оқыту бойынша білімімді нығайтқым келеді. Алдымен шағын практикалық жобалармен жаттығуды жоспарлаймын."],
+    masters:["Магистратура","Бакалаврды аяқтағаннан кейін ақпараттық жүйелер, AI немесе технологияға жақын бағытта магистратурада оқуды қарастырғым келеді."],
+    career:["Мансап және тәжірибе","Тағылымдамадан өтіп, нақты әзірлеу топтарында тәжірибе жинап, кәсіби бағдарламалық жобалардың қалай жасалатынын үйренгім келеді."],
+    teaching:["Оқыту және білім бөлісу","Болашақта техникалық білімімді басқалармен бөлісіп, университетте сабақ беруді қарастырғым келеді."],
+    growth:["Жеке даму","Ағылшын тілімді, қарым-қатынас дағдыларымды және өзіме деген сенімділігімді дамытуды жалғастырғым келеді."],
+    projects:["Мағыналы жобалар","Пайдалы қосымшалар жасап, кері байланыстан үйреніп, әр жобадан алған тәжірибемді құжаттап отырғым келеді."]
+  },
+  ru: {
+    cooking:["Кулинария","Готовка — моё творческое хобби. Мне нравится пробовать новые рецепты, готовить блюда и замечать, как небольшие изменения ингредиентов влияют на результат."],
+    badminton:["Бадминтон","Мне нравится бадминтон: он помогает оставаться активной и отвлечься от учёбы. Мне нравится сочетание концентрации, движения и быстрых решений."],
+    reading:["Чтение","Чтение помогает мне узнавать новые идеи, расширять словарный запас и проводить время спокойно, вдали от экранов."],
+    webtoon:["Манга и вебтуны","Я люблю читать мангу и вебтуны. Сейчас читаю “Remarried Empress” и “Impress”. Истории также помогают мне практиковать языки."],
+    kdrama:["Корейские дорамы","Мне нравятся корейские дорамы, особенно романтические истории. Одна из любимых — “Необычный адвокат У Ён У”."],
+    kpop:["K-pop","Я слушаю K-pop. Одна из любимых групп — TXT, особенно мне нравится Huening Kai."],
+    volunteer:["Волонтёрство","Волонтёрство даёт мне возможность помогать другим, работать в команде и получать опыт за пределами учёбы."],
+    ai:["ИИ и машинное обучение","Я хочу укрепить знания математики, анализа данных и машинного обучения. Сначала планирую практиковаться на небольших проектах."],
+    masters:["Магистратура","После бакалавриата я хотела бы рассмотреть магистратуру в области информационных систем, ИИ или смежных технологий."],
+    career:["Карьера и опыт","Я планирую искать стажировки, получать опыт в командах разработки и изучать полный процесс создания программных продуктов."],
+    teaching:["Преподавание и обмен знаниями","В будущем я хотела бы делиться техническими знаниями и, возможно, преподавать в университете."],
+    growth:["Личное развитие","Я хочу продолжать улучшать английский, навыки общения и уверенность в себе, сохраняя любознательность и дисциплину."],
+    projects:["Полезные проекты","Я хочу создавать практичные приложения, учиться на обратной связи и документировать свой опыт."]
+  }
+};
+const localizedProjects = {
+  kk: {
+    bitebox:["BiteBox — тағам жеткізу жүйесі","Топтық Django жобасы. Тапсырыс беру, төлем, промокод және курьер арқылы жеткізу үдерістерін біріктіреді.",["Не туралы","PostgreSQL қолданатын Django негізіндегі тағам жеткізу жүйесі."],["Негізгі мүмкіндіктер","Тапсырыстар мен тапсырыс құрамын басқару; промокод жеңілдіктерін қолдану; карта (демо) және қолма-қол төлем; курьерді тағайындау және жеткізу күйін бақылау."],["Технологиялар","Python · Django · Django REST Framework · PostgreSQL"],["Үйренгенім","Деректер моделін құру, API, тексеру, рөлдерге негізделген қолжетімділік және автоматты тестілеу."]],
+    campus:["Smart Campus — бөлме брондау","Студенттерге бөлменің белгілі бір уақытқа бос екенін тексеруге көмектесетін қосымша.",["Мүмкіндіктер","Бөлмелерді көру; сыйымдылығы мен жабдықтары бойынша сүзу; уақыт аралығын тексеру; сәйкес бөлме болмаса бос күйді көрсету."],["Брондау ережелері","Уақыт дұрыс болуы, басталу уақыты болашақта болуы, ұзақтығы 120 минуттан аспауы, бөлме бұғатталмаған болуы және басқа брондаумен қабаттаспау керек."],["Технологиялар","React · TypeScript · Vite"],["Үйренгенім","Талаптарды кодқа айналдыру, шеткі жағдайларды тексеру және бизнес логиканы интерфейстен бөлу."]],
+    album:["Album Browser","Альбомдар туралы ақпаратты көрсететін Angular front-end оқу жобасы.",["Мақсаты","API-ден алынған құрылымды деректерді интерфейсте көрсету."],["Технологиялар","Angular · TypeScript · REST API"],["Үйренгенім","Компоненттер, типтелген деректер, API сұраулары және тізімдерді көрсету."]],
+    research:["University Research System","Университеттегі зерттеу жұмыстары туралы деректерді модельдеуге арналған Java OOP тапсырмасы.",["Мақсаты","Кластар мен объектілер арқылы байланысты деректерді сипаттау."],["Технологиялар","Java · OOP"],["Үйренгенім","Класс жобалау, инкапсуляция және объектілер арасындағы байланыс."]],
+    bank:["Bank Account Management","Банк шоты мен оның негізгі операцияларын модельдейтін Java жобасы.",["Мақсаты","Шот күйін объект арқылы сақтау және басқару."],["Негізгі ұғымдар","Баланс, ақша салу, ақша алу және қате операцияларды тексеру."],["Технологиялар","Java · OOP"],["Үйренгенім","Инкапсуляция, әдістер, конструкторлар және енгізуді тексеру."]],
+    chess:["Chess Move Validation","Шахмат фигурасының жүрісі ережеге сай екенін тексеретін логикалық тапсырма.",["Мақсаты","Ойын ережелерін нақты шарттарға айналдыру."],["Қалай жұмыс істейді","Фигура түрі мен бастапқы және соңғы ұяшықтарға қарап жүрістің дұрыстығын тексереді."],["Технологиялар","Java · Алгоритмдер"],["Үйренгенім","Ережелерді шағын жағдайларға бөлу және шеткі мәндерді тексеру."]],
+    movie:["Movie App","Фильмдер туралы ақпаратты қарауға арналған web development жобасы.",["Мақсаты","Контентті түсінікті интерфейсте көрсету және қолданушы әрекетіне жауап беру."],["Технологиялар","HTML · CSS · JavaScript"],["Үйренгенім","Интерфейс құрылымы, оқылымды дизайн және JavaScript оқиғалары."]],
+    todo:["To-Do List","Тапсырмалар тізімін басқаруға арналған Python жобасы.",["Мүмкіндіктер","Тапсырма қосу, тізімді көру, орындалу күйін өзгерту және қажетсіз тапсырманы жою."],["Технологиялар","Python"],["Үйренгенім","Тізімдер, функциялар, басқару ағыны және енгізуді өңдеу."]]
+  },
+  ru: {
+    bitebox:["BiteBox — система доставки еды","Командный backend-проект на Django, охватывающий путь заказа от оформления до оплаты и доставки курьером.",["О проекте","Система доставки еды на Django и PostgreSQL."],["Основные возможности","Управление заказами и их позициями; скидки по промокоду; демонстрационная оплата картой и наличными; назначение курьера и отслеживание доставки."],["Технологии","Python · Django · Django REST Framework · PostgreSQL"],["Чему я научилась","Моделированию данных, разработке API, проверке данных, ролевому доступу и автоматизированному тестированию."]],
+    campus:["Smart Campus — проверка доступности аудиторий","Приложение, помогающее студентам проверить, свободна ли аудитория в выбранный промежуток времени.",["Возможности","Просмотр аудиторий; фильтрация по вместимости и оборудованию; проверка времени; сообщение, если подходящих аудиторий нет."],["Правила бронирования","Время должно быть корректным, начало — в будущем, длительность — не более 120 минут; аудитория не должна быть заблокирована, а бронь не должна пересекаться с другой."],["Технологии","React · TypeScript · Vite"],["Чему я научилась","Переводить требования в код, проверять граничные случаи и отделять бизнес-логику от интерфейса."]],
+    album:["Album Browser","Учебный front-end проект на Angular для просмотра информации об альбомах.",["Назначение","Отображение структурированных данных, полученных из API."],["Технологии","Angular · TypeScript · REST API"],["Чему я научилась","Компонентной структуре, типизации данных, API-запросам и отображению списков."]],
+    research:["University Research System","Учебное Java-задание по ООП для моделирования информации об университетских исследованиях.",["Назначение","Представление связанных данных с помощью классов и объектов."],["Технологии","Java · ООП"],["Чему я научилась","Проектированию классов, инкапсуляции и связям между объектами."]],
+    bank:["Bank Account Management","Java-проект для моделирования банковского счёта и основных операций с ним.",["Назначение","Хранение состояния счёта и управление им через методы объекта."],["Основные понятия","Баланс, пополнение, снятие средств и проверка недопустимых операций."],["Технологии","Java · ООП"],["Чему я научилась","Инкапсуляции, методам, конструкторам и проверке ввода."]],
+    chess:["Chess Move Validation","Логическая задача на проверку корректности хода шахматной фигуры.",["Назначение","Перевод правил игры в точные условия."],["Как работает","Проверяет тип фигуры, начальную и конечную позиции и соответствие хода правилам."],["Технологии","Java · алгоритмы"],["Чему я научилась","Разделению правил на отдельные случаи и проверке граничных сценариев."]],
+    movie:["Movie App","Учебный web-проект для просмотра информации о фильмах.",["Назначение","Понятно отображать контент и реагировать на действия пользователя."],["Технологии","HTML · CSS · JavaScript"],["Чему я научилась","Структуре интерфейса, читабельному дизайну и обработке событий JavaScript."]],
+    todo:["To-Do List","Python-проект для управления списком задач.",["Возможности","Добавление задач, просмотр списка, изменение статуса выполнения и удаление ненужных задач."],["Технологии","Python"],["Чему я научилась","Работе со списками, функциями, управлением потоком и обработкой ввода."]]
+  }
+};
 const dialog = document.getElementById('detailDialog');
 const dialogTitle = document.getElementById('detailTitle');
 const dialogText = document.getElementById('detailText');
 document.querySelectorAll('[data-detail]').forEach(button => {
   button.addEventListener('click', () => {
-    const item = detailContent[button.dataset.detail];
+    const key = button.dataset.detail;
+    const item = localizedDetailContent[currentLanguage]?.[key] || detailContent[key];
     if (!item) return;
     dialog.classList.remove('project-readme-dialog');
     document.getElementById('detailExtra').replaceChildren();
@@ -569,11 +626,13 @@ const projectReadmes = {
 function openProjectDetails(key){
   const item=projectReadmes[key];
   if(!item) return;
-  document.getElementById('detailTitle').textContent=item.title;
-  document.getElementById('detailText').textContent=item.intro;
+  const localized=localizedProjects[currentLanguage]?.[key];
+  document.getElementById('detailTitle').textContent=localized?.[0] || item.title;
+  document.getElementById('detailText').textContent=localized?.[1] || item.intro;
   const extra=document.getElementById('detailExtra');
   extra.replaceChildren();
-  item.sections.forEach(([heading,body])=>{
+  const sections=localized ? localized.slice(2) : item.sections;
+  sections.forEach(([heading,body])=>{
     const section=document.createElement('section');
     section.className='readme-section';
     const h=document.createElement('h3'); h.textContent=heading; section.appendChild(h);
@@ -589,7 +648,8 @@ function openProjectDetails(key){
   if(item.link){
     const a=document.createElement('a');
     a.className='readme-repo-link';a.href=item.link;a.target='_blank';a.rel='noopener noreferrer';
-    a.textContent='Open project repository ↗';extra.appendChild(a);
+    a.textContent=({kk:'Жобаның репозиторийін ашу ↗',ru:'Открыть репозиторий проекта ↗',en:'Open project repository ↗'})[currentLanguage] || 'Open project repository ↗';
+    extra.appendChild(a);
   }
   const dialog=document.getElementById('detailDialog');
   dialog.classList.add('project-readme-dialog');
