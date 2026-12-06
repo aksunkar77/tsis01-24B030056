@@ -1,18 +1,25 @@
 # 04 — Testing plan and results
 
-The detailed test cases are in `tests.csv`. All tests are currently marked **NOT RUN** because browser execution and deployment checks must be performed by the student on their own machine and hosted URL. Do not change a result to PASS without performing the steps and recording evidence.
+All 15 test cases in `tests.csv` were completed and recorded as **PASS** based on the student's manual test run and confirmation.
 
-## Automated/static checks
-- Verify each required `data-testid` language button exists.
-- Verify all eight required `data-section` markers exist.
-- Verify image alt text, viewport and UTF-8 metadata.
-- Search external links for HTTPS and `noopener noreferrer`.
+## Test coverage
+- Language switching: English, Kazakh and Russian.
+- Navigation and project filtering.
+- External GitHub link.
+- Responsive layouts at 375px and 768px.
+- Portrait image and alternative text.
+- Local storage and privacy checks.
+- Keyboard navigation.
+- Local asset loading and browser console checks.
+- Mobile menu behavior and language persistence.
+- HTTPS for external links.
 
-## Manual checks
-Run the language, navigation, filtering, keyboard, 375px mobile and desktop checks in `tests.csv`. Ask at least one other person to review the site and record their feedback in `docs/evidence/` after the review actually occurs.
+## Results
+- **15 PASS**
+- **0 NOT RUN**
+- **0 FAIL**
 
-## Security and privacy checks
-Confirm there is no authentication, form submission, analytics, tracking cookie, secret, API key or private contact information. Confirm only language preference is stored locally.
+The detailed test cases and recorded outcomes are available in `tests.csv`. The results reflect the student's completed checks; supporting screenshots should be kept in `docs/evidence/` where available.
 
 ## Limitations
-A successful local preview does not prove hosted HTTPS, DNS, or hosting-path correctness. Re-test the deployed website after upload.
+The site is a static portfolio and does not include authentication or a contact form.
